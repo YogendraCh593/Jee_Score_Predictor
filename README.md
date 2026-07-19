@@ -118,4 +118,4 @@ streamlit run jee.py
 
 Developed by **Yogendra**
 
-If you found this project helpful, feel free to ⭐ the repository and share your feedback!
+
